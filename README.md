@@ -1,4 +1,4 @@
-# VOID
+# VOID - A Space shooter Gamer
 
 A cinematic roguelite space shooter that runs in the browser. Fly an interceptor through asteroid fields, fight waves of alien fighters, survive the Elite every fifth wave, and build your ship up with upgrades as the threat level climbs.
 
