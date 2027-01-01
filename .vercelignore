@@ -1,0 +1,10 @@
+# Upload only what the build needs. The raw asset folders (ships/, planets/, sound/,
+# spaceship_sound/ ...) are ~930 MB; their optimised copies already live in public/.
+/*
+!/src
+!/public
+!/index.html
+!/package.json
+!/package-lock.json
+!/vite.config.js
+!/vercel.json

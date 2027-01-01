@@ -1,0 +1,23 @@
+# dependencies and build output
+node_modules/
+dist/
+.vercel/
+
+# OS / editor
+.DS_Store
+*.log
+.env*
+
+# raw source assets (large originals); the optimised, game-ready copies live in public/
+/ships/
+/planets/
+/creatures/
+/logos/
+/sound/
+/spaceship_sound/
+/creature sounds/
+/alarm/
+/alienship/
+/random_sounds/
+/boss_fights/
+/stitch_game_hud_redesign/
